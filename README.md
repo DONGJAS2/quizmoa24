@@ -17,3 +17,7 @@ node websrc/qa.cjs
 ```
 
 Cloudflare Workers의 정적 자산 설정은 `wrangler.toml`에 있습니다. 정적 파일은 `public/` 안의 내용만 배포합니다. 도메인 기준으로 퀴즈마다 고유 주소를 사용하며, 사이트맵은 `/sitemap.xml`에 있습니다.
+
+## GitHub Pages 미리보기
+
+GitHub Actions에서 퀴즈 데이터와 정답 흐름을 검사한 뒤 미리보기를 생성합니다. 미리보기는 검색 색인에서 제외하도록 지정했고, 광고·방문자 통계 스크립트를 불러오지 않습니다. 정식 도메인용 배포 파일은 별도의 `public/`에 유지됩니다.
