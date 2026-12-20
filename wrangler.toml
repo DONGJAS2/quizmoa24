@@ -1,0 +1,7 @@
+name = "quizmoa24"
+compatibility_date = "2026-12-19"
+workers_dev = true
+routes = [{ pattern = "quizmoa24.com", custom_domain = true }]
+[assets]
+directory = "./public"
+html_handling = "auto-trailing-slash"

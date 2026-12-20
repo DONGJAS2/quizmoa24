@@ -1,0 +1,237 @@
+상식 문항 검토용 출처 메모
+각 항목은 해당 세트의 참고 자료입니다. 각 문항과 해설은 새로 작성했으며 연산 문항의 답은 단위 정의로 직접 계산했습니다.
+
+1. 세계 수도 퀴즈 (world-capitals)
+세계 수도와 도시 위치, 브라질리아 건설 및 웰링턴 해협
+https://unstats.un.org/unsd/ungegn/sessions/2019-new-york-ungegn-1st-session/documents/GEGN.2_2019_CRP.131_Rev.1_World_Capital_City_Names.pdf
+https://ungegn.un.org/dashboard/cities/details?id=235
+https://whc.unesco.org/en/list/445/
+https://www.nca.gov.au/education/canberras-history/canberra-seat-government
+https://teara.govt.nz/en/capital-city/print
+https://nzhistory.govt.nz/media/video/cook-straits-dangerous-waters-roadside-stories
+https://goturkiye.com/culturaljourneys/the-gateway-from-ankara-to-anatolia
+https://www.spain.info/en/destination/madrid/
+https://www.visitportugal.com/en/destinos/lisboa/255867
+https://www.berlin.de/rbmskzl/en/the-senate/political-structure/
+https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/land-climate.html
+
+2. 세계 랜드마크 퀴즈 (world-landmarks)
+유네스코 세계유산, 뉴욕의 자유의 여신상과 치첸이트사 세부 정보
+https://whc.unesco.org/en/list/252/
+https://whc.unesco.org/en/list/395/
+https://whc.unesco.org/en/list/274/
+https://whc.unesco.org/en/list/438/
+https://www.nps.gov/stli/learn/statue-of-liberty-facts.htm
+https://whc.unesco.org/en/list/166
+https://whc.unesco.org/en/list/668/
+https://whc.unesco.org/en/list/404/
+https://whc.unesco.org/en/list/320
+https://inah.gob.mx/foto-del-dia/el-castillo-de-chichen-itza-arquitectura-astronomia-y-tiempo
+
+3. 세계 지리 상식 퀴즈 (world-geography)
+대륙과 지형, 위도와 경도, 해양의 면적
+https://education.nationalgeographic.org/resource/Continent/?hl=en_US
+https://oceanservice.noaa.gov/facts/biggestocean.html
+https://oceanservice.noaa.gov/facts/smallestocean.html
+https://oceanservice.noaa.gov/facts/longitude.html
+https://science.nasa.gov/earth/earth-observatory/an-astronauts-view-of-the-himalayas-144355/
+https://science.nasa.gov/photojournal/mouth-of-the-amazon/
+https://education.nationalgeographic.org/resource/peninsula/
+
+4. 태양계 행성 퀴즈 (solar-system)
+NASA 행성 자료, 소행성대, 달과 태양
+https://science.nasa.gov/solar-system/planets/
+https://science.nasa.gov/solar-system/solar-system-facts/
+https://science.nasa.gov/venus/venus-facts/
+https://science.nasa.gov/mars/facts/
+https://science.nasa.gov/jupiter/jupiter-facts/
+https://science.nasa.gov/saturn/facts/
+https://science.nasa.gov/moon/moon-phases/
+https://science.nasa.gov/solar-system/asteroids/facts/
+https://science.nasa.gov/dwarf-planets/ceres/facts/
+https://science.nasa.gov/uranus/facts/
+https://science.nasa.gov/sun/facts/
+
+5. 생활 과학 퀴즈 (everyday-science)
+물의 성질과 상태, 대기와 빛, 전하와 전류
+https://www.usgs.gov/water-science-school/science/condensation-and-water-cycle
+https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle
+https://water.usgs.gov/edu/watercycle-kids-adv.html
+https://www.usgs.gov/water-science-school/science/water-density?qt-science_center_objects=0
+https://science.nasa.gov/earth/facts/
+https://www.energy.gov/documents/theharnessedatomteacherseditionweb26feb2016pdf#page=27
+https://science.nasa.gov/ems/02_anatomy/
+https://science.nasa.gov/ems/09_visiblelight/
+https://www.nist.gov/pml/owm/si-units-electric-current
+https://www.energy.gov/science/doe-explainselectrons
+
+6. 동물 상식 퀴즈 (animal-facts)
+동물 분류와 먹이, 생태 및 형태
+https://animals.sandiegozoo.org/animals/bat
+https://animals.sandiegozoo.org/animals/platypus
+https://animals.sandiegozoo.org/animals/spider
+https://animals.sandiegozoo.org/animals/camel
+https://animals.sandiegozoo.org/animals/koala
+https://animals.sandiegozoo.org/animals/giraffe
+https://animals.sandiegozoo.org/animals/frog-and-toad
+https://animals.sandiegozoo.org/animals/chameleon
+https://oceanservice.noaa.gov/facts/penguinsfly.html
+https://www.fisheries.noaa.gov/national/outreach-and-education/fun-facts-about-wonderful-whales
+
+7. 명화와 미술 작품 퀴즈 (famous-art)
+미술관 및 박물관의 작품 설명과 소장품 정보
+https://www.louvre.fr/en/explore/visitor-trails/beyonce-and-jay-z-s-louvre-highlights/the-mona-lisa
+https://www.moma.org/collection/works/79802
+https://www.musee-orangerie.fr/en/node/33
+https://www.munch.no/en/our-collection/a-scream-through-culture/
+https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring
+https://www.musee-rodin.fr/en/musee/collections/oeuvres/thinker
+https://www.museoreinasofia.es/en/collections/artwork/guernica-0/
+https://www.uffizi.it/en/artworks/birth-of-venus
+https://www.metmuseum.org/art/collection/search/56353
+https://www.museum.go.kr/MUSEUM/contents/M0504000000.do?relicId=551&schM=view
+
+8. 스포츠 상식 퀴즈 (sports-basics)
+각 경기 연맹, 협회 및 리그의 규칙과 용어
+https://www.mlb.com/glossary/standard-stats/grand-slam
+https://assets.fiba.basketball/image/upload/documents-corporate-wabc-start-coaching-eng-facilitator-handbook.pdf#page=60
+https://www.theifab.com/laws/latest/the-start-and-restart-of-play/
+https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html
+https://www.usga.org/content/usga/home-page/articles/2026/01/world-play-terminology-golf-lingo.html
+https://worldcurling.org/about/curling/
+https://www.worldathletics.org/en/disciplines/road-running/marathon
+https://system.bwfbadminton.com/documents/folder_1_81/Statutes/CHAPTER-4---RULES-OF-THE-GAME/Section%204.1-%20Laws%20of%20Badminton%20-%2019052018A.pdf#page=3
+https://www.worldarchery.sport/sport/disciplines/target-archery
+https://blob.iihf.com/iihf-media/iihfmvc/media/contentimages/3_the_iihf/2025-26_iihf_rulebook_22122025-v1.pdf#page=42
+
+9. 세계 국기 퀴즈 (world-flags)
+국기 디자인과 국가 상징에 대한 각국 정부 자료
+https://www.canada.ca/en/canadian-heritage/services/flag-canada-description.html
+https://www.aboutswitzerland.eda.admin.ch/en/swiss-flag
+https://www.gov.br/defesa/pt-br/arquivos/ajuste-01/estado_e_defesa/livro_branco/lbdna_2013a_inga_net.pdf/%40%40download/file#page=23
+https://eoiashgabat.gov.in/info-on-india.php
+https://www.elysee.fr/en/french-presidency/the-french-flag
+https://vietnam.gov.vn/national-flag-emblem-anthem-declaration-of-independence-68960
+https://www.usa.gov/flag
+https://www.mois.go.kr/chd/sub/a05/birth/screen.do
+https://nic.gov.np/files/new_files/constitution-of-nepal.pdf#page=9
+https://www.mofa.go.jp/files/000481576.pdf#page=2
+
+10. 세계 음식 퀴즈 (world-food)
+국가관광청 및 유네스코의 음식 문화 소개
+https://vietnam.travel/things-to-do/must-try-noodles-vietnam/
+https://www.japan.travel/en/guide/sushi-in-japan/
+https://ich.unesco.org/en/RL/art-of-neapolitan-pizzaiuolo-00722
+https://www.spain.info/gcc/en/destinations/valencia/
+https://ich.unesco.org/en/RL/traditional-mexican-cuisine-00400
+https://ich.unesco.org/en/RL/tom-yum-goong-kung-sour-and-spicy-shrimp-soup-01879
+https://ich.unesco.org/en/RL/baguette-bread-craft-knowledge-and-culture-01883
+https://ich.unesco.org/en/RL/knowledge-know-how-and-practices-pertaining-to-the-production-and-consumption-of-couscous-01602?RL=01602&lang=en
+https://ich.unesco.org/en/RL/kimjang-00881
+https://www.italia.it/en/lombardy/things-to-do/typical-food-and-dishes-in-lombardy-italy
+
+11. 악기 이름 퀴즈 (orchestra-instruments)
+필하모니아 오케스트라 악기 도감 및 연주 방식
+https://philharmonia.co.uk/resources/instruments/
+https://philharmonia.co.uk/resources/instruments/viola/
+https://philharmonia.co.uk/resources/instruments/cello/
+https://philharmonia.co.uk/resources/instruments/flute/
+https://philharmonia.co.uk/resources/instruments/trombone/
+https://philharmonia.co.uk/resources/instruments/horn/
+https://philharmonia.co.uk/resources/instruments/timpani/
+
+12. 날씨와 구름 퀴즈 (weather-facts)
+기상 용어, 강풍과 태풍의 구조, 광학 현상
+https://www.weather.gov/lub/wxglossary
+https://www.noaa.gov/jetstream/tropical/tropical-cyclone-introduction/tropical-cyclone-structure
+https://weather.metoffice.gov.uk/learn-about/weather/optical-effects/rainbows
+https://weather.metoffice.gov.uk/guides/observations/how-we-measure-wind
+https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog
+https://www.weather.gov/wrn/spring-thunderstorm-sm
+
+13. 식물과 꽃 퀴즈 (plants-and-flowers)
+식물 기관, 번식 및 씨의 분산
+https://extension.oregonstate.edu/catalog/em-9904-vegetative-plant-parts
+https://extension.oregonstate.edu/catalog/em-9900-reproductive-plant-parts
+https://research.fs.usda.gov/feis/species-reviews/taroff
+https://static.csbsju.edu/documents/Herbarium/Publications/saupe_conifers.pdf#page=1
+
+14. 바다 생물 퀴즈 (ocean-animals)
+해양동물 생김새와 행동, 극피동물의 관족
+https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-pacific-octopus
+https://oceanservice.noaa.gov/facts/seahorse.html/
+https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-otter
+https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin
+https://oceanservice.noaa.gov/facts/coral.html
+https://www.fisheries.noaa.gov/sea-turtles
+https://www.fisheries.noaa.gov/feature-story/12-shark-facts-may-surprise-you
+https://oceanservice.noaa.gov/facts/seacuke.html
+https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/bigfin-reef-squid
+https://ocean.si.edu/ocean-life/invertebrates/sea-stars-urchins-and-relatives
+
+15. 공룡 상식 퀴즈 (dinosaurs)
+미국 자연사박물관과 영국 자연사박물관 공룡 도감
+https://www.amnh.org/dinosaurs/dinosaur-facts
+https://www.nhm.ac.uk/discover/dino-directory/triceratops.html
+https://www.nhm.ac.uk/discover/dino-directory/Stegosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/Ankylosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/Diplodocus.html
+https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html
+https://www.amnh.org/explore/news-blogs/what-is-a-pterosaur
+https://www.nhm.ac.uk/discover/why-are-birds-the-only-surviving-dinosaurs.html
+
+16. 우리 몸 상식 퀴즈 (human-body)
+미국 국립보건원 계열의 인체 기관 구조와 기능 설명
+https://www.nhlbi.nih.gov/health/heart/blood-flow
+https://www.nhlbi.nih.gov/health/lungs/breathing-benefits
+https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works
+https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works
+https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work
+https://www.nidcd.nih.gov/health/how-do-we-hear
+https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain
+https://www.nhlbi.nih.gov/health/lungs/body-controls-breathing
+
+17. 발명품과 과학사 퀴즈 (great-inventions)
+조선의 발명과 인쇄, 기술사 원자료 및 광학 안내
+https://encykorea.aks.ac.kr/Article/E0058337
+https://encykorea.aks.ac.kr/Article/E0047854
+https://encykorea.aks.ac.kr/Article/E0035191
+https://www.unesco.org/en/memory-world/baegun-hwasang-chorok-buljo-jikji-simche-yojeol-volii-second-volume-anthology-great-buddhist-priests
+https://www.loc.gov/everyday-mysteries/categories/technology/item/who-is-credited-with-inventing-the-telephone
+https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/
+https://www.si.edu/object/1903-wright-flyer%3Anasm_A19610048000
+https://home.cern/science/computing/the-birth-of-the-web/
+https://www.denso-wave.com/en/system/qr/fundamental/qrcode/qrc/
+https://www.ncbi.nlm.nih.gov/books/NBK546149/
+
+18. 지구 내부와 암석 퀴즈 (rocks-and-earth)
+미국 지질조사국 지구 내부, 화산, 암석의 종류와 지진 용어
+https://pubs.usgs.gov/gip/dynamic/inside.html
+https://www.usgs.gov/faqs/what-difference-between-magma-and-lava
+https://www.usgs.gov/faqs/what-are-igneous-rocks
+https://www.usgs.gov/faqs/what-are-sedimentary-rocks?page=1&qt-news_science_products=0
+https://www.usgs.gov/faqs/what-are-metamorphic-rocks
+https://pubs.usgs.gov/gip/acidrain/4.html
+https://www.usgs.gov/glossary/earthquake-hazards-program
+
+19. 대한민국 지리 퀴즈 (korea-geography)
+한국민족문화대백과사전 자연지리와 문화유산 개별 항목
+https://encykorea.aks.ac.kr/Article/E0061563
+https://encykorea.aks.ac.kr/Article/E0029053
+https://encykorea.aks.ac.kr/Article/E0068817
+https://encykorea.aks.ac.kr/Article/E0062680
+https://encykorea.aks.ac.kr/Article/E0002925
+https://encykorea.aks.ac.kr/Article/E0024933
+https://encykorea.aks.ac.kr/Article/E0064671
+https://encykorea.aks.ac.kr/Article/E0015953
+https://encykorea.aks.ac.kr/Article/E0031976
+https://encykorea.aks.ac.kr/Article/E0042960
+https://encykorea.aks.ac.kr/Article/E0011334
+
+20. 생활 속 단위 퀴즈 (everyday-units)
+미국 표준기술연구소 국제단위계 접두어, 부피, 단위 환산표
+https://www.nist.gov/pml/owm/metric-si-prefixes
+https://www.nist.gov/si-redefinition/definitions-si-base-units
+https://www.nist.gov/pml/owm/si-units-volume
+https://www.nist.gov/system/files/documents/2025/12/30/appc-26-HB44-20251222.pdf#page=4
+
