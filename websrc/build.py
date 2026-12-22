@@ -7,6 +7,10 @@ root=Path(__file__).resolve().parent
 out=root/'preview' if os.environ.get('QUIZ_PREVIEW')=='1' else root.parent/'public'
 data=root.parent/'data'
 out.mkdir(exist_ok=True)
+(out/'en').mkdir(exist_ok=True)
+english=(root/'en-index.html').read_text(encoding='utf8')
+if os.environ.get('QUIZ_PREVIEW')=='1':english=english.replace('<head>','<head><meta name="robots" content="noindex,nofollow">')
+(out/'en'/'index.html').write_text(english,encoding='utf8')
 domain=os.environ.get('QUIZ_DOMAIN','quizmoa24.com')
 assert re.fullmatch('[a-z0-9.-]+',domain)
 base='https://'+domain+'/'
@@ -55,7 +59,7 @@ for f in out.glob('*.html'):
 for f in ['theme.css','mark.svg','hero.webp']:shutil.copyfile(root/f,out/f)
 save('ads.txt',f'google.com, {publisher[3:]}, DIRECT, f08c47fec0942fa0\n')
 save('robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
-save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+base+k+'</loc></url>\n' for k in ['',*slugs,'about','privacy',*guide_slugs])+'</urlset>\n')
+save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+base+k+'</loc></url>\n' for k in ['',*slugs,'about','privacy',*guide_slugs,'en/'])+'</urlset>\n')
 save('app.js',"'use strict';\n(()=>{\nconst slugs="+js(slugs)+', icons='+js({k:ico(k) for k in gestures})+';\n'+(root/'app.js').read_text()+'\n})();\n')
 def logo():return '<a class="brand" href="/"><img src="/mark.svg" alt="" width="39" height="39">퀴즈모아<b>24</b></a>'
 def shell(s,title,desc,body,kind='quiz',payload=None):
@@ -97,6 +101,8 @@ def shell(s,title,desc,body,kind='quiz',payload=None):
 <footer><div class="wrap"><div class="footbar"><strong>© {brand}</strong><a href="/about">사이트 소개</a><a href="/privacy">개인정보 안내</a></div><p>퀴즈를 풀고 해설로 복습해 보세요. 점수는 가볍게 즐기는 기록으로 활용해 주세요.</p></div></footer>
 {data}</body></html>
 '''
+    if not s:
+        html=html.replace('</head>', "<link rel=\"alternate\" hreflang=\"ko\" href=\"https://quizmoa24.com/\"><link rel=\"alternate\" hreflang=\"en\" href=\"https://quizmoa24.com/en/\"><link rel=\"alternate\" hreflang=\"x-default\" href=\"https://quizmoa24.com/\">"+'</head>').replace('</header>', '</header>'+"<div aria-label=\"언어 선택 / Language\" role=\"navigation\" style=\"display:flex;justify-content:flex-end;align-items:center;gap:6px;padding:8px 4%;background:#fff;border-bottom:1px solid #dce3e9;font:14px/1.4 system-ui,sans-serif;color:#26384a\"><span lang=\"ko\" aria-current=\"page\" style=\"padding:6px 11px;border-radius:7px;background:#e9eef4;font-weight:700\">한국어</span><a lang=\"en\" hreflang=\"en\" href=\"/en/\" style=\"padding:5px 11px;border:1px solid #bac8d4;border-radius:7px;text-decoration:none;font-weight:700;color:#164d85;background:white\">English</a></div>")
     save((s or 'index')+'.html',html)
 def bookmark(s):
     return f'<button type="button" class="keep" data-save="{s}" aria-label="{h(items[s]["title"])} 저장" aria-pressed="false">{ico("bookmark")}</button>'
