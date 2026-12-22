@@ -26,6 +26,7 @@ urls=[x[0].text for x in ET.parse(out/'sitemap.xml').getroot()]
 root=urls[0]
 assert root.startswith('https://') and root.endswith('/')
 assert root+'sitemap.xml' in read('robots.txt')
+guide_names={row[0] for row in json.loads((base/'guides.json').read_text())['pages']}
 names=set();titles=set();descs=set();questions=[];categories=Counter();slugs=[]
 for p in out.glob('*.html'):
     doc=P();f=p.read_text();doc.feed(f);doc.close()
@@ -46,7 +47,10 @@ for p in out.glob('*.html'):
             if '.' not in path:path+='.html'
             assert (out/path).is_file(),(ref,p.name,path)
         if u.fragment:assert 'id="'+u.fragment+'"' in (read(path) if u.path else f),(ref,p.name)
-    if p.stem not in ['index','about','privacy']:
+    if p.stem in guide_names:
+        assert '<h1>' in f
+        if p.stem!='guide': assert '<section>' in f
+    if p.stem not in {'index','about','privacy',*guide_names}:
         assert {'intro','quiz-data','stage','related','start'}<=doc.ids
         payload=json.loads(re.search('id="quiz-data">(.+?)</script>',f)[1])
         slug=payload['slug'];slugs.append(slug)
@@ -57,12 +61,12 @@ for p in out.glob('*.html'):
         assert '/'+slug not in doc.refs
         categories[payload['category']]+=1
         questions.extend(q['q'] for q in payload['questions'])
-assert len(names)==len(urls)==len(set(urls))==len(titles)==len(descs)==len(slugs)+3
+assert len(names)==len(urls)==len(set(urls))==len(titles)==len(descs)==len(slugs)+3+len(guide_names)
 home=read('index.html')
 links=re.findall('<article data-key="([^"]+)"',home)
 assert len(links)==len(set(links))==len(slugs) and set(links)==set(slugs)
 if '--preview' not in sys.argv:
-    assert len(names)==103
+    assert len(names)==103+len(guide_names)
     assert len(categories)==5 and all(n==20 for n in categories.values())
     dupes=[q for q,n in Counter(questions).items() if n>1]
     assert not dupes,dupes[:10]

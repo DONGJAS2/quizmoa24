@@ -44,15 +44,18 @@ for n,k in enumerate(['general','initials','fun','korean','logic']):
     if not preview: assert len(rows)==20,(k,len(rows))
 slugs=[s for row in itertools.zip_longest(*sets.values()) for s in row if s]
 count=len(slugs)
+guides=json.loads((root/'guides.json').read_text())
+guide_slugs=[row[0] for row in guides['pages']]
+assert not set(guide_slugs)&set(slugs)
 assert len({q['title'] for q in items.values()})==count
 assert len({q['description'] for q in items.values()})==count
 # Keep generated previews out of subsequent builds.
 for f in out.glob('*.html'):
-    if f.stem not in {'index','about','privacy',*slugs}:f.unlink()
+    if f.stem not in {'index','about','privacy',*slugs,*guide_slugs}:f.unlink()
 for f in ['theme.css','mark.svg','hero.webp']:shutil.copyfile(root/f,out/f)
 save('ads.txt',f'google.com, {publisher[3:]}, DIRECT, f08c47fec0942fa0\n')
 save('robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
-save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+base+k+'</loc></url>\n' for k in ['',*slugs,'about','privacy'])+'</urlset>\n')
+save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+base+k+'</loc></url>\n' for k in ['',*slugs,'about','privacy',*guide_slugs])+'</urlset>\n')
 save('app.js',"'use strict';\n(()=>{\nconst slugs="+js(slugs)+', icons='+js({k:ico(k) for k in gestures})+';\n'+(root/'app.js').read_text()+'\n})();\n')
 def logo():return '<a class="brand" href="/"><img src="/mark.svg" alt="" width="39" height="39">퀴즈모아<b>24</b></a>'
 def shell(s,title,desc,body,kind='quiz',payload=None):
@@ -126,7 +129,7 @@ home=f'''
 <button class="outline" id="more" hidden>퀴즈 더 보기</button>
 </section>
 '''
-shell('',f'{brand} | 무료 상식·초성·넌센스·맞춤법·추리 퀴즈 {count}개',f'하루 10문제로 두뇌를 깨워 보세요. 무료 퀴즈 {count}개에서 마음에 드는 주제를 고르고 정답 해설, 오답 복습, 친구와 점수 공유까지 회원가입 없이 즐겨요.',home,'home')
+shell('',f'{brand} | 무료 상식·초성·넌센스·맞춤법·추리 퀴즈 {count}개',f'하루 10문제로 두뇌를 깨워 보세요. 무료 퀴즈 {count}개에서 마음에 드는 주제를 고르고 정답 해설, 오답 복습, 친구와 점수 공유까지 회원가입 없이 즐겨요.',home+guides['home'],'home')
 guidance={
  '상식':'답을 고르면 정답과 함께 기억해 둘 만한 배경지식이 나와요. 헷갈린 내용은 마지막에 다시 확인해 보세요.',
  '초성':'문제에 나온 초성을 한 글자씩 읽고 힌트에 딱 맞는 낱말을 골라 보세요. 글자 수를 먼저 세어 보아도 좋아요.',
@@ -161,6 +164,7 @@ for s in slugs:
 <section class="related" id="related"><h2>다음 퀴즈도 도전해 볼까요?</h2><div class="grid">{cards(more)}</div></section>'''
     shell(s,q['title']+' | '+brand,q['description']+' 10문제를 풀고 각 문항의 정답과 해설을 바로 확인해 보세요.',top,payload={k:q[k] for k in ['slug','title','category','questions']})
 def info(s,title,desc,body):shell(s,title+' | '+brand,desc,'<article class="panel reading"><h1>'+title+'</h1>'+body+'<a class="primary" href="/#quizzes">퀴즈 고르기 '+ico('arrow')+'</a></article>','info')
+for s,title,desc,body in guides['pages']: info(s,title,desc,body)
 reference_notes='\n'.join(p.read_text() for p in data.glob('*-sources.txt'))
 references=[('https://www.korean.go.kr/kornorms/m/m_regltn.do','국립국어원 · 한글 맞춤법과 해설'),
     ('https://www.korean.go.kr/hangeul/principle/004.html','국립국어원 · 외래어 표기'),
