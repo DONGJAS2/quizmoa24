@@ -44,7 +44,8 @@ for p in out.glob('*.html'):
         if u.path:
             assert u.path.startswith('/'),(ref,p.name)
             path=u.path[1:] or 'index'
-            if '.' not in path:path+='.html'
+            if path.endswith('/'):path+='index.html'
+            elif '.' not in path:path+='.html'
             assert (out/path).is_file(),(ref,p.name,path)
         if u.fragment:assert 'id="'+u.fragment+'"' in (read(path) if u.path else f),(ref,p.name)
     if p.stem in guide_names:
@@ -61,7 +62,16 @@ for p in out.glob('*.html'):
         assert '/'+slug not in doc.refs
         categories[payload['category']]+=1
         questions.extend(q['q'] for q in payload['questions'])
-assert len(names)==len(urls)==len(set(urls))==len(titles)==len(descs)==len(slugs)+3+len(guide_names)
+english=read('en/index.html')
+assert '<html lang="en">' in english and f'<link rel="canonical" href="{root}en/">' in english
+if '--preview' in sys.argv:
+    assert 'noindex,nofollow' in english
+    for f in out.glob('*.html'):
+        html_text=f.read_text()
+        assert '<meta name="robots" content="noindex,nofollow">' in html_text and 'pagead/js/adsbygoogle.js' not in html_text and 'googletagmanager.com/gtag/js' not in html_text,f.name
+assert 'hreflang="ko"' in english and 'hreflang="en"' in english and (root+'en/') in urls
+assert set(urls)==names|{root+'en/'} and len(urls)==len(set(urls))
+assert len(names)==len(titles)==len(descs)==len(slugs)+3+len(guide_names)
 home=read('index.html')
 links=re.findall('<article data-key="([^"]+)"',home)
 assert len(links)==len(set(links))==len(slugs) and set(links)==set(slugs)

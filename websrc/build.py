@@ -67,13 +67,13 @@ def shell(s,title,desc,body,kind='quiz',payload=None):
     data='' if payload is None else f'<script type="application/json" id="quiz-data">{js(payload)}</script>'
     title=h(title);desc=h(desc)
     nav='<a href="/#quizzes" class="all" aria-label="전체 퀴즈">'+ico('book')+'전체 퀴즈</a>' if s else '<button id="saved" class="all" aria-label="저장한 퀴즈" aria-pressed="false">'+ico('bookmark')+'저장한 퀴즈</button>'
-    ads=f'<script async crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={publisher}"></script>' if kind!='info' else ''
+    ads=f'<script async crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={publisher}"></script>' if kind!='info' and not preview else ''
     html=f'''<!doctype html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title>
+{'<meta name="robots" content="noindex,nofollow">' if preview else ''}<title>{title}</title>
 <meta name="description" content="{desc}">
 <meta name="theme-color" content="#fffcf6">
 <meta name="google-adsense-account" content="{publisher}">
@@ -126,6 +126,7 @@ home=f'''
 </div>
 <img src="/hero.webp" width="900" height="900" alt="" fetchpriority="high">
 </section>
+<section id="learnProgress" class="progress-summary" aria-labelledby="learnTitle"><div><h2 id="learnTitle">내 학습 기록</h2><p id="learnSummary" role="status">이 브라우저에서 완료한 퀴즈와 만점 달성을 확인하세요.</p></div><button type="button" class="outline" id="resetProgress" disabled>점수 기록 삭제</button></section>
 <section id="quizzes" aria-labelledby="heading">
 <div class="listbar"><h2 id="heading">전체 퀴즈</h2><b id="total" aria-live="polite">{count}</b>
 <label class="search">{ico('search')}<input type="search" id="search" maxlength="80" placeholder="퀴즈 검색" aria-label="퀴즈 검색"></label></div>
@@ -183,10 +184,10 @@ sources='<h2>함께 읽어 볼 자료</h2><p>맞춤법과 상식 문제를 만�
 info('about','퀴즈모아24 소개','오늘의 퀴즈, 과목별 문제 풀이와 해설, 점수 공유 및 저장 목록 사용법을 알려드려요.',f'''
 <p>퀴즈모아24는 쉬는 시간에 한 주제씩 가볍게 도전할 수 있는 무료 퀴즈 모음이에요. 상식, 초성, 넌센스, 맞춤법, 추리 다섯 가지 분야에 {count}개의 퀴즈를 준비했어요.</p>
 <h2>오늘의 퀴즈는 매일 바뀌어요</h2><p>한국 시간으로 날짜가 바뀌면 첫 화면에서 다른 주제를 소개해요. 랜덤 퀴즈를 눌러 새로운 분야에 도전하거나 북마크를 눌러 다음에 풀 문제를 모아 보세요.</p>
-<h2>답을 고르면 바로 해설이 나와요</h2><p>퀴즈마다 열 문제가 있어요. 제한 시간은 없으며 각 문제의 답은 한 번만 고를 수 있어요. 한 문제당 10점씩, 만점은 100점이에요. 마지막에 틀린 문제와 내가 고른 답, 올바른 풀이를 다시 볼 수 있어요.</p>
-<h2>친구에게 점수로 도전장을 보내요</h2><p>점수 링크를 보내면 친구가 같은 퀴즈에 도전할 수 있어요. 공유 점수는 URL에 저장되는 재미용 기록이에요. 한 번 더 풀 때는 보기 순서가 달라질 수 있어요.</p>{sources}''')
+<h2>답을 고르면 바로 해설이 나와요</h2><p>퀴즈마다 열 문제가 있어요. 제한 시간은 없으며 각 문제의 답은 한 번만 고를 수 있어요. 한 문제당 10점씩, 만점은 100점이에요. 마지막에 틀린 문제와 내가 고른 답, 올바른 풀이를 다시 볼 수 있어요. 틀린 문제만 다시 풀어 정답을 기억할 수 있습니다. 오답 연습 점수는 전체 10문제 점수에 합산하지 않아요.</p>
+<h2>내 학습 기록</h2><p>전체 10문제를 완료하면 이 브라우저에 퀴즈별 최고 정답 수와 최근 정답 수만 기록합니다. 홈에서 도전한 퀴즈 수와 만점 달성을 확인하고 기록을 삭제할 수 있어요.</p><h2>친구에게 점수로 도전장을 보내요</h2><p>점수 링크를 보내면 친구가 같은 퀴즈에 도전할 수 있어요. 공유 점수는 URL에 저장되는 재미용 기록이에요. 한 번 더 풀 때는 보기 순서가 달라질 수 있어요.</p>{sources}''')
 info('privacy','개인정보 및 쿠키 안내','퀴즈 응답의 처리와 저장한 퀴즈 삭제, 결과 공유, 방문 통계와 광고 쿠키 설정을 안내합니다.','''
-<h2>퀴즈와 저장 목록</h2><p>퀴즈를 풀 때 이름이나 연락처를 묻지 않아요. 채점과 복습은 지금 쓰는 브라우저에서 처리하며 운영자에게 개별 답안이 전송되지 않아요. 새로고침하면 풀던 내용은 사라져요. 저장한 퀴즈의 식별자는 브라우저의 로컬 저장소에 남아요. 북마크를 다시 누르거나 사이트 데이터를 삭제해 지울 수 있어요. 퀴즈 목록의 분류와 검색 내용은 브라우저의 방문 기록 상태에 임시로 보관될 수 있어요.</p>
+<h2>퀴즈와 저장 목록</h2><p>퀴즈를 풀 때 이름이나 연락처를 묻지 않아요. 채점과 복습은 지금 쓰는 브라우저에서 처리하며 운영자에게 개별 답안이 전송되지 않아요. 새로고침하면 풀던 내용과 해당 회차의 오답 연습 목록은 사라져요. 전체 10문제를 완료하면 각 퀴즈의 최근·최고 정답 수만 브라우저의 로컬 저장소에 저장합니다. 개별 답안은 저장하지 않으며 홈의 점수 기록 삭제 버튼으로 지울 수 있어요. 저장한 퀴즈의 식별자는 브라우저의 로컬 저장소에 남아요. 북마크를 다시 누르거나 사이트 데이터를 삭제해 지울 수 있어요. 퀴즈 목록의 분류와 검색 내용은 브라우저의 방문 기록 상태에 임시로 보관될 수 있어요.</p>
 <h2>링크 공유</h2><p>점수를 공유하면 링크에 맞힌 개수가 들어가요. 링크를 받은 사람은 그 점수를 볼 수 있어요. 개별 답안은 공유 링크에 포함되지 않아요.</p>
 <h2>접속 정보와 방문 통계</h2><p>호스팅 업체 Cloudflare는 서비스 제공과 보안을 위해 IP 주소와 요청 정보 등을 처리할 수 있어요. Google 애널리틱스를 통해 페이지 조회, 기기 정보, 퀴즈 시작 및 완료 등 이용 통계를 분석할 수 있어요.</p>
 <h2>광고와 쿠키</h2><p>Google 애드센스 등 광고 서비스에서 쿠키와 기기 식별자를 사용할 수 있어요. Google과 협력업체는 이 사이트 또는 다른 웹사이트의 방문 정보를 바탕으로 광고를 제공할 수 있어요. 쿠키는 브라우저 설정에서 삭제하거나 차단할 수 있어요.</p>

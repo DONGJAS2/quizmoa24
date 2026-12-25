@@ -257,3 +257,5 @@ footer p{font-size:13px}
 .study strong{font-size:15px;color:var(--accent2)}
 .study div p{margin-top:4px}
 @media(max-width:540px){.study summary{gap:8px;font-size:14px}.study div{padding:13px 14px}}
+
+.progress-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line,#e2ddd0);border-radius:16px;padding:16px 20px;background:white;margin:16px 0}.progress-summary h2{font-size:17px;margin:0 0 4px}.progress-summary p{font-size:14px;margin:0;color:#536273}.progress-summary button{font-size:13px;white-space:nowrap}.progress-summary button:disabled{opacity:.5;cursor:not-allowed}.practiceScore{font-size:1.5rem;font-weight:750;margin:16px 0}.result #practice{margin:12px 0}@media(max-width:540px){.progress-summary{align-items:flex-start;flex-direction:column;padding:14px}.progress-summary button{min-height:40px}}
